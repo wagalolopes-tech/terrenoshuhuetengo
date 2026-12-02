@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuchumatanes Inmobiliario | Terrenos en Huehuetenango</title>
+  <style>
+    :root {
+      --bg: #07120e;
+      --surface: #0d211a;
+      --surface-2: #132e25;
+      --text: #f3f7f5;
+      --muted: #b7c9c2;
+      --oro: #facc15;
+      --esmeralda: #10b981;
+      --borde: rgba(250, 204, 21, 0.38);
+    }
+
+    html.light {
+      --bg: #f4f1ea;
+      --surface: #ffffff;
+      --surface-2: #f9f6f0;
+      --text: #14221c;
+      --muted: #4b5d55;
+      --oro: #b45309;
+      --esmeralda: #059669;
+      --borde: rgba(180, 83, 9, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    .contenedor {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--borde);
+      padding: 12px 16px;
+    }
+
+    .header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .marca {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .escudo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--oro);
+      background: rgba(250, 204, 21, 0.14);
+      color: var(--oro);
+      font-weight: 900;
+      font-size: 15px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .marca-titulo {
+      font-weight: 900;
+      font-size: 15px;
+      color: var(--oro);
+    }
+
+    .marca-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .acciones-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button,
+    select,
+    input,
+    textarea {
+      font-family: inherit;
+    }
+
+    .btn-modo {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--borde);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-wa {
+      display: inline-block;
+      background: var(--esmeralda);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .marco-cuchumatan {
+      background: var(--surface);
+      border-radius: 22px;
+      padding: 20px;
+      border: 2px solid var(--oro);
+      outline: 4px solid rgba(16, 185, 129, 0.22);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      margin-bottom: 20px;
+    }
+
+    .etiqueta {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.16);
+      border: 1px solid var(--borde);
+      color: var(--oro);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .bienvenida-box {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin: 12px 0 14px;
+    }
+
+    .pregunta-subir {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--oro);
+      margin-top: 6px;
+      margin-bottom: 10px;
+    }
+
+    .fila-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-ir-subir {
+      display: inline-block;
+      background: var(--oro);
+      color: #111827;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: 13px;
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+
+    .btn-copiar {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--oro);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 720px) {
+      .hero-grid {
+        grid-template-columns: 1.7fr 0.9fr;
+        align-items: center;
+      }
+    }
+
+    .caja-comision {
+      border: 2px solid var(--oro);
+      background: rgba(250, 204, 21, 0.12);
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .porcentaje {
+      font-size: 34px;
+      font-weight: 900;
+      color: var(--oro);
+      line-height: 1.1;
+    }
+
+    .aviso-5 {
+      margin-top: 12px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+
+    .panel-filtro {
+      background: var(--surface);
+      border: 1px solid var(--borde);
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .filtro-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    label.campo-lbl {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    select,
+    input[type="text"],
+    input[type="url"],
+    textarea {
+      width: 100%;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+
+    .lista-terrenos {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 720px) {
+      .lista-terrenos {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .tarjeta-terreno {
+      background: var(--surface);
+      border: 2px solid var(--oro);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .fotos-4 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      background: #040a08;
+      padding: 3px;
+    }
+
+    .foto-box {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      position: relative;
+      background: var(--surface-2);
+    }
+
+    .foto-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cuerpo-tarjeta {
+      padding: 16px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .badge-mun {
+      background: rgba(250, 204, 21, 0.16);
+      color: var(--oro);
+      border: 1px solid var(--borde);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .badge-com {
+      background: rgba(16, 185, 129, 0.16);
+      color: var(--esmeralda);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .titulo-precio {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .precio {
+      font-weight: 900;
+      color: var(--oro);
+      white-space: nowrap;
+    }
+
+    .meta-info {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .detalles-legales {
+      background: var(--surface-2);
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      margin-bottom: 10px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .desc-texto {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .btn-video {
+      background: var(--surface-2);
+      color: var(--oro);
+      border: 1px solid var(--borde);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+
+    .caja-video {
+      margin-top: 8px;
+      padding: 10px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--borde);
+      font-size: 12px;
+    }
+
+    .pie-tarjeta {
+      padding: 0 16px 16px;
+    }
+
+    .btn-consultar {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--esmeralda);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 11px;
+      border-radius: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .grid-3 {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+    }
+
+    .bloque-media {
+      background: var(--surface-2);
+      border: 1px solid var(--borde);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .check-5 {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid var(--borde);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .error-msg {
+      background: rgba(220, 38, 38, 0.15);
+      border: 1px solid rgba(220, 38, 38, 0.5);
+      color: #fca5a5;
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    html.light .error-msg {
+      color: #991b1b;
+    }
+
+    .btn-publicar {
+      width: 100%;
+      background: var(--oro);
+      color: #111827;
+      border: none;
+      border-radius: 14px;
+      padding: 13px;
+      font-size: 15px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 16px 32px;
+      border-top: 1px solid var(--borde);
+      background: var(--surface);
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="marca">
+        <div class="escudo">HC</div>
+        <div>
+          <div class="marca-titulo">CUCHUMATANES INMOBILIARIO</div>
+          <div class="marca-sub">Inmobiliaria en Huehuetenango • Estilo tradicional y moderno</div>
+        </div>
+      </div>
+
+      <div class="acciones-top">
+        <button id="btnModo" type="button" class="btn-modo">☀️ Modo Día</button>
+        <a
+          class="btn-wa"
+          href="https://api.whatsapp.com/send?phone=50250179290&text=Hola%2C%20bienvenidos.%20Somos%20inmobiliaria%20en%20Huehuetenango%20y%20por%20cada%20venta%20cerrada%20se%20cobra%20el%205%25%20de%20comisi%C3%B3n.%20Quiero%20subir%20informaci%C3%B3n%20de%20mi%20terreno."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp +502 5017-9290
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="marco-cuchumatan">
+      <div class="hero-grid">
+        <div>
+          <span class="etiqueta">INMOBILIARIA • 32 MUNICIPIOS DE HUEHUETENANGO • ZONAS 1 A 12</span>
+          <h1>Bienvenido a Cuchumatanes Inmobiliario</h1>
+
+          <div class="bienvenida-box">
+            <p style="font-size:13px;font-weight:700;">
+              ¡Bienvenido! Somos una inmobiliaria en Huehuetenango con identidad tradicional de los Cuchumatanes y enfoque moderno. Por cada venta cerrada cobramos una <strong>comisión del 5%</strong>.
+            </p>
+            <p class="pregunta-subir">¿Quieres subir información de tu terreno?</p>
+            <div class="fila-cta">
+              <a href="#publicar" class="btn-ir-subir">Sí, subir información de mi terreno</a>
+              <button id="btnCopiarNum" type="button" class="btn-copiar">Copiar +502 5017-9290</button>
+            </div>
+          </div>
+
+          <p class="desc-texto">
+            Diseñado para cargar rápido y gastar pocos datos. Incluye medidas estándar (<strong>20 x 20</strong> y <strong>20.90</strong>), datos de escritura, empeño y promesa de compraventa, <strong>mínimo 4 fotos</strong> comprimidas automáticamente, <strong>1 video</strong> bajo demanda y WhatsApp <strong>+502 5017-9290</strong> (Guatemala y EE. UU.).
+          </p>
+        </div>
+
+        <div class="caja-comision">
+          <div style="font-size:11px;font-weight:800;color:var(--oro);">INMOBILIARIA • COMISIÓN</div>
+          <div class="porcentaje">5%</div>
+          <div style="font-size:12px;color:var(--muted);">Se cobra el 5% por cada venta cerrada</div>
+        </div>
+      </div>
+
+      <div class="aviso-5">
+        <strong>Aviso de comisión inmobiliaria:</strong> Somos inmobiliaria y por cada venta cerrada se cobra el <strong>5% de comisión</strong>. Contacto directo por WhatsApp: <strong>+502 5017-9290</strong>.
+      </div>
+    </section>
+
+    <section class="panel-filtro">
+      <div class="filtro-top">
+        <h2 style="margin:0;">Filtrar por municipio o zona</h2>
+        <button id="btnLimpiar" type="button" class="btn-modo">Mostrar todos</button>
+      </div>
+      <div class="grid-2">
+        <div>
+          <label class="campo-lbl" for="filtroMunicipio">Municipio (32 de Huehuetenango)</label>
+          <select id="filtroMunicipio">
+            <option value="">Todos los 32 municipios</option>
+          </select>
+        </div>
+        <div>
+          <label class="campo-lbl" for="filtroZona">Zona (Cabecera: Zona 1 a Zona 12)</label>
+          <select id="filtroZona">
+            <option value="">Todas las zonas (1 a 12)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <div class="filtro-top">
+      <h2 style="margin:0;">Terrenos disponibles</h2>
+      <span id="contador" style="font-size:12px;font-weight:800;color:var(--oro);">0 terrenos</span>
+    </div>
+
+    <section id="listaTerrenos" class="lista-terrenos"></section>
+
+    <section id="publicar" class="marco-cuchumatan">
+      <span class="etiqueta">SUBIR INFORMACIÓN DE TU TERRENO</span>
+      <h2>¿Quieres subir información de tu terreno?</h2>
+      <p class="desc-texto">
+        Somos inmobiliaria y cobramos el <strong>5% de comisión por cada venta cerrada</strong>. Indica medida, tipo de escritura, si está empeñada y si hay disposición para promesa de compraventa, adjunta <strong>mínimo 4 fotos</strong> (se comprimen solas para ahorrar internet) y agrega tu video opcional.
+      </p>
+
+      <form id="formTerreno">
+        <div class="grid-2" style="margin-bottom:12px;">
+          <div>
+            <label class="campo-lbl" for="titulo">Título o ubicación de referencia *</label>
+            <input id="titulo" type="text" required placeholder="Ej. Terreno plano con buen acceso" />
+          </div>
+          <div>
+            <label class="campo-lbl" for="precio">Precio *</label>
+            <input id="precio" type="text" required placeholder="Ej. Q 250,000 o $ 35,000" />
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div>
+            <label class="campo-lbl" for="municipio">Municipio (32) *</label>
+            <select id="municipio" required></select>
+          </div>
+          <div>
+            <label class="campo-lbl" for="zona">Zona (1 a 12) *</label>
+            <select id="zona" required></select>
+          </div>
+          <div>
+            <label class="campo-lbl" for="medidaSelect">Medida estándar *</label>
+            <select id="medidaSelect" required>
+              <option value="20 x 20 (estándar)">20 x 20 (estándar)</option>
+              <option value="20.90 (estándar)">20.90 (estándar)</option>
+              <option value="Otra medida">Otra medida (escribir abajo)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="campoMedidaExtra" style="display:none;margin-bottom:12px;">
+          <label class="campo-lbl" for="medidaPersonalizada">Especificar otra medida *</label>
+          <input id="medidaPersonalizada" type="text" placeholder="Ej. 25 x 30 o 2 cuerdas" />
+        </div>
+
+        <div class="grid-3">
+          <div>
+            <label class="campo-lbl" for="tipoEscritura">Tipo de escritura *</label>
+            <select id="tipoEscritura" required>
+              <option value="Escritura registrada">Escritura registrada</option>
+              <option value="Escritura pública">Escritura pública</option>
+              <option value="Por confirmar / en trámite">Por confirmar / en trámite</option>
+            </select>
+          </div>
+          <div>
+            <label class="campo-lbl" for="estadoEmpeno">¿Está empeñada? *</label>
+            <select id="estadoEmpeno" required>
+              <option value="No está empeñada (libre de gravamen)">No está empeñada (libre de gravamen)</option>
+              <option value="Sí está empeñada / con gravamen">Sí está empeñada / con gravamen</option>
+              <option value="Por confirmar">Por confirmar</option>
+            </select>
+          </div>
+          <div>
+            <label class="campo-lbl" for="promesaCompraventa">¿Dispuesta a promesa de compraventa? *</label>
+            <select id="promesaCompraventa" required>
+              <option value="Sí, dispuesta a promesa de compraventa">Sí, dispuesta a promesa de compraventa</option>
+              <option value="No / por negociar">No / por negociar</option>
+              <option value="A consultar">A consultar</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label class="campo-lbl" for="descripcion">Descripción (acceso, agua, luz, acuerdos o notas)</label>
+          <textarea id="descripcion" rows="3" placeholder="Escribe los detalles principales del terreno..."></textarea>
+        </div>
+
+        <div class="bloque-media">
+          <div class="filtro-top" style="margin-bottom:6px;">
+            <label class="campo-lbl" for="inputFotos" style="margin:0;color:var(--oro);">
+              Fotos del terreno (mínimo 4 fotos) *
+            </label>
+            <span id="estadoFotos" style="font-size:12px;font-weight:700;">0 / 4 fotos mínimas</span>
+          </div>
+          <input id="inputFotos" type="file" accept="image/*" multiple />
+          <p class="meta-info" style="margin-top:6px;margin-bottom:0;">
+            Selecciona al menos 4 fotos. Se ajustan de tamaño para cargar rápido sin gastar muchos datos.
+          </p>
+          <div id="previewFotos" class="preview-grid"></div>
+        </div>
+
+        <div class="bloque-media">
+          <label class="campo-lbl" for="inputVideo">Video del terreno (opcional: archivo o enlace)</label>
+          <input id="inputVideo" type="file" accept="video/*" style="margin-bottom:8px;" />
+          <input id="urlVideo" type="url" placeholder="O pega un enlace de video (opcional)" />
+          <p class="meta-info" style="margin-top:6px;margin-bottom:0;">
+            No se reproduce automáticamente para ahorrar datos de quienes visitan la página.
+          </p>
+        </div>
+
+        <label class="check-5">
+          <input id="aceptaComision" type="checkbox" required style="margin-top:2px;" />
+          <span>
+            Entiendo que son inmobiliaria, que se cobra el <strong>5% de comisión por cada venta cerrada</strong> y que el contacto es al WhatsApp <strong>+502 5017-9290</strong>.
+          </span>
+        </label>
+
+        <div id="errorMsg" class="error-msg" style="display:none;"></div>
+
+        <button type="submit" class="btn-publicar">Publicar información del terreno</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div style="font-weight:800;color:var(--oro);">CUCHUMATANES INMOBILIARIO • HUEHUETENANGO</div>
+    <div style="margin-top:4px;">Inmobiliaria • 5% de comisión por cada venta cerrada • WhatsApp: <strong>+502 5017-9290</strong></div>
+  </footer>
+
+  <script>
+    const WA_NUMERO = "50250179290";
+    const WA_VISIBLE = "+502 5017-9290";
+
+    function armarEnlaceWa(texto) {
+      return `https://api.whatsapp.com/send?phone=${WA_NUMERO}&text=${encodeURIComponent(texto)}`;
+    }
+
+    const MUNICIPIOS = [
+      "Huehuetenango", "Chiantla", "Malacatancito", "Cuilco", "Nentón",
+      "San Pedro Necta", "Jacaltenango", "San Pedro Soloma", "San Ildefonso Ixtahuacán",
+      "Santa Bárbara", "La Libertad", "La Democracia", "San Miguel Acatán",
+      "San Rafael La Independencia", "Todos Santos Cuchumatán", "San Juan Atitán",
+      "Santa Eulalia", "San Mateo Ixtatán", "Colotenango", "San Sebastián Huehuetenango",
+      "Tectitán", "Concepción Huista", "San Juan Ixcoy", "San Antonio Huista",
+      "San Sebastián Coatán", "Barillas (Santa Cruz Barillas)", "Aguacatán",
+      "San Rafael Pétzal", "San Gaspar Ixchil", "Santiago Chimaltenango",
+      "Santa Ana Huista", "Unión Cantinil"
+    ];
+
+    const ZONAS = [
+      "Zona 1", "Zona 2", "Zona 3", "Zona 4", "Zona 5", "Zona 6",
+      "Zona 7", "Zona 8", "Zona 9", "Zona 10", "Zona 11", "Zona 12"
+    ];
+
+    function fotoSvg(texto, c1, c2) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/>
+        </linearGradient></defs>
+        <rect width="400" height="300" fill="url(#g)"/>
+        <polygon points="0,230 130,145 250,210 400,150 400,300 0,300" fill="#06100c" opacity="0.45"/>
+        <circle cx="330" cy="65" r="26" fill="#facc15" opacity="0.85"/>
+        <text x="18" y="258" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold">${texto}</text>
+        <text x="18" y="282" fill="#fde047" font-family="sans-serif" font-size="12">Inmobiliaria • 5% comisión al cerrar</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    const INICIALES = [
+      {
+        id: "ini-1",
+        titulo: "Lote en zona céntrica con vista a los Cuchumatanes",
+        precio: "Q 320,000",
+        municipio: "Huehuetenango",
+        zona: "Zona 5",
+        medida: "20 x 20 (estándar)",
+        tipoEscritura: "Escritura registrada",
+        estadoEmpeno: "No está empeñada (libre de gravamen)",
+        promesaCompraventa: "Sí, dispuesta a promesa de compraventa",
+        descripcion: "Medida estándar 20 x 20, buen acceso vehicular y sector ordenado. Comisión del 5% por cada venta cerrada.",
+        fotos: [
+          fotoSvg("Foto 1 • Frente", "#132e25", "#1f513f"),
+          fotoSvg("Foto 2 • Panorama", "#183b2f", "#b45309"),
+          fotoSvg("Foto 3 • Lindero", "#0d211a", "#059669"),
+          fotoSvg("Foto 4 • Acceso", "#132e25", "#0f766e")
+        ],
+        videoUrl: "",
+        videoNombre: ""
+      },
+      {
+        id: "ini-2",
+        titulo: "Terreno fresco con medida estándar 20.90",
+        precio: "Q 210,000",
+        municipio: "Chiantla",
+        zona: "Zona 1",
+        medida: "20.90 (estándar)",
+        tipoEscritura: "Escritura pública",
+        estadoEmpeno: "No está empeñada (libre de gravamen)",
+        promesaCompraventa: "Sí, dispuesta a promesa de compraventa",
+        descripcion: "Medida estándar 20.90, clima fresco y buen potencial. Inmobiliaria con 5% de comisión al cerrar venta.",
+        fotos: [
+          fotoSvg("Foto 1 • Entrada", "#14532d", "#15803d"),
+          fotoSvg("Foto 2 • Terreno", "#1e3a2f", "#ca8a04"),
+          fotoSvg("Foto 3 • Camino", "#0f291e", "#047857"),
+          fotoSvg("Foto 4 • Entorno", "#132e25", "#92400e")
+        ],
+        videoUrl: "",
+        videoNombre: ""
+      }
+    ];
+
+    const CLAVE_STORAGE = "cuchumatanes_inmobiliaria_v5";
+    let terrenos = [];
+    let fotosListas = [];
+    let videoNombre = "";
+
+    function cargarDatos() {
+      try {
+        const raw = localStorage.getItem(CLAVE_STORAGE);
+        if (raw) {
+          const arr = JSON.parse(raw);
+          if (Array.isArray(arr) && arr.length > 0) {
+            terrenos = arr;
+            return;
+          }
+        }
+      } catch (e) {}
+      terrenos = [...INICIALES];
+      guardarDatos();
+    }
+
+    function guardarDatos() {
+      try {
+        localStorage.setItem(CLAVE_STORAGE, JSON.stringify(terrenos));
+      } catch (e) {}
+    }
+
+    function llenarOpciones() {
+      const m1 = document.getElementById("municipio");
+      const m2 = document.getElementById("filtroMunicipio");
+      const z1 = document.getElementById("zona");
+      const z2 = document.getElementById("filtroZona");
+
+      MUNICIPIOS.forEach((m) => {
+        m1.add(new Option(m, m));
+        m2.add(new Option(m, m));
+      });
+
+      ZONAS.forEach((z) => {
+        z1.add(new Option(z, z));
+        z2.add(new Option(z, z));
+      });
+    }
+
+    const medidaSelect = document.getElementById("medidaSelect");
+    const campoMedidaExtra = document.getElementById("campoMedidaExtra");
+    const medidaPersonalizada = document.getElementById("medidaPersonalizada");
+
+    medidaSelect.addEventListener("change", () => {
+      const esOtra = medidaSelect.value === "Otra medida";
+      campoMedidaExtra.style.display = esOtra ? "block" : "none";
+      medidaPersonalizada.required = esOtra;
+    });
+
+    function obtenerMedidaFinal() {
+      if (medidaSelect.value === "Otra medida") {
+        return medidaPersonalizada.value.trim();
+      }
+      return medidaSelect.value;
+    }
+
+    function comprimirFoto(file, anchoMax = 760, calidad = 0.62) {
+      return new Promise((resolve, reject) => {
+        const lector = new FileReader();
+        lector.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const escala = Math.min(1, anchoMax / img.width);
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.max(1, Math.round(img.width * escala));
+            canvas.height = Math.max(1, Math.round(img.height * escala));
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL("image/jpeg", calidad));
+          };
+          img.onerror = reject;
+          img.src = ev.target.result;
+        };
+        lector.onerror = reject;
+        lector.readAsDataURL(file);
+      });
+    }
+
+    document.getElementById("inputFotos").addEventListener("change", async (e) => {
+      const archivos = Array.from(e.target.files || []);
+      const estado = document.getElementById("estadoFotos");
+      const prev = document.getElementById("previewFotos");
+      if (!archivos.length) return;
+
+      estado.textContent = "Comprimiendo fotos...";
+      const resultado = [];
+      for (const f of archivos) {
+        try {
+          resultado.push(await comprimirFoto(f));
+        } catch (err) {}
+      }
+
+      fotosListas = resultado;
+      estado.textContent = `${fotosListas.length} foto(s) ${fotosListas.length >= 4 ? "✅ (mínimo 4 listo)" : "⚠️ (mínimo 4)"}`;
+      prev.innerHTML = fotosListas
+        .map((src, idx) => `<div class="foto-box" style="border-radius:8px;"><img src="${src}" alt="Foto ${idx + 1}" /></div>`)
+        .join("");
+    });
+
+    document.getElementById("inputVideo").addEventListener("change", (e) => {
+      const f = e.target.files?.[0];
+      videoNombre = f ? f.name : "";
+    });
+
+    function pintarTerrenos() {
+      const lista = document.getElementById("listaTerrenos");
+      const cont = document.getElementById("contador");
+      const fMun = document.getElementById("filtroMunicipio").value;
+      const fZona = document.getElementById("filtroZona").value;
+
+      const filtrados = terrenos.filter((t) => {
+        return (!fMun || t.municipio === fMun) && (!fZona || t.zona === fZona);
+      });
+
+      cont.textContent = `${filtrados.length} ${filtrados.length === 1 ? "terreno" : "terrenos"}`;
+
+      if (!filtrados.length) {
+        lista.innerHTML = `<div class="panel-filtro" style="grid-column:1/-1;text-align:center;">No hay terrenos con ese filtro.</div>`;
+        return;
+      }
+
+      lista.innerHTML = filtrados
+        .map((t) => {
+          const fotos = Array.isArray(t.fotos) && t.fotos.length ? t.fotos : [fotoSvg("Terreno", "#132e25", "#1f513f")];
+          const escritura = t.tipoEscritura || "Por confirmar / en trámite";
+          const empeno = t.estadoEmpeno || "Por confirmar";
+          const promesa = t.promesaCompraventa || "A consultar";
+
+          const waHref = armarEnlaceWa(
+            `Hola, bienvenidos. Somos inmobiliaria y por cada venta cerrada se cobra el 5% de comisión. Me interesa "${t.titulo}" en ${t.municipio} (${t.zona}), medida ${t.medida}, precio ${t.precio}. Escritura: ${escritura}. Empeño: ${empeno}. Promesa compraventa: ${promesa}.`
+          );
+          const tieneVideo = Boolean(t.videoUrl || t.videoNombre);
+
+          return `
+            <article class="tarjeta-terreno">
+              <div>
+                <div class="fotos-4">
+                  ${fotos.slice(0, 4).map((src, i) => `
+                    <div class="foto-box">
+                      <img src="${src}" alt="${t.titulo} foto ${i + 1}" loading="lazy" />
+                    </div>
+                  `).join("")}
+                </div>
+                <div class="cuerpo-tarjeta">
+                  <div class="badges">
+                    <span class="badge-mun">${t.municipio} • ${t.zona}</span>
+                    <span class="badge-com">5% comisión al cerrar</span>
+                  </div>
+                  <div class="titulo-precio">
+                    <h3 style="font-size:17px;font-weight:800;">${t.titulo}</h3>
+                    <span class="precio">${t.precio}</span>
+                  </div>
+                  <div class="meta-info">Medida: <strong>${t.medida}</strong> • Fotos: ${fotos.length}</div>
+
+                  <div class="detalles-legales">
+                    <div><strong>Escritura:</strong> ${escritura}</div>
+                    <div><strong>Empeño:</strong> ${empeno}</div>
+                    <div><strong>Promesa compraventa:</strong> ${promesa}</div>
+                  </div>
+
+                  ${t.descripcion ? `<p class="desc-texto">${t.descripcion}</p>` : ""}
+                  ${tieneVideo ? `
+                    <button type="button" class="btn-video" data-vid="${t.id}">🎬 Ver video (bajo demanda)</button>
+                    <div id="vid-${t.id}" class="caja-video" style="display:none;"></div>
+                  ` : ""}
+                </div>
+              </div>
+              <div class="pie-tarjeta">
+                <a class="btn-consultar" href="${waHref}" target="_blank" rel="noopener noreferrer">
+                  Consultar por WhatsApp (${WA_VISIBLE})
+                </a>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      lista.querySelectorAll(".btn-video").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-vid");
+          const item = terrenos.find((x) => x.id === id);
+          const box = document.getElementById(`vid-${id}`);
+          if (!item || !box) return;
+
+          if (box.style.display === "block") {
+            box.style.display = "none";
+            box.innerHTML = "";
+            return;
+          }
+
+          box.style.display = "block";
+          if (item.videoUrl) {
+            box.innerHTML = `<a href="${item.videoUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--esmeralda);font-weight:700;">Abrir enlace de video</a>`;
+          } else {
+            box.innerHTML = `Video adjunto: <strong>${item.videoNombre}</strong>. Se reproduce al abrir el archivo local para ahorrar datos.`;
+          }
+        });
+      });
+    }
+
+    document.getElementById("formTerreno").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const err = document.getElementById("errorMsg");
+      const medidaFinal = obtenerMedidaFinal();
+
+      if (!medidaFinal) {
+        err.textContent = "Selecciona una medida estándar (20 x 20 o 20.90) o escribe la medida del terreno.";
+        err.style.display = "block";
+        return;
+      }
+
+      if (fotosListas.length < 4) {
+        err.textContent = "Debes elegir al menos 4 fotos del terreno antes de publicar.";
+        err.style.display = "block";
+        return;
+      }
+
+      err.style.display = "none";
+
+      terrenos.unshift({
+        id: "t-" + Date.now(),
+        titulo: document.getElementById("titulo").value.trim(),
+        precio: document.getElementById("precio").value.trim(),
+        municipio: document.getElementById("municipio").value,
+        zona: document.getElementById("zona").value,
+        medida: medidaFinal,
+        tipoEscritura: document.getElementById("tipoEscritura").value,
+        estadoEmpeno: document.getElementById("estadoEmpeno").value,
+        promesaCompraventa: document.getElementById("promesaCompraventa").value,
+        descripcion: document.getElementById("descripcion").value.trim(),
+        fotos: [...fotosListas],
+        videoUrl: document.getElementById("urlVideo").value.trim(),
+        videoNombre
+      });
+
+      guardarDatos();
+      pintarTerrenos();
+
+      e.target.reset();
+      campoMedidaExtra.style.display = "none";
+      medidaPersonalizada.required = false;
+      fotosListas = [];
+      videoNombre = "";
+      document.getElementById("estadoFotos").textContent = "0 / 4 fotos mínimas";
+      document.getElementById("previewFotos").innerHTML = "";
+      document.getElementById("listaTerrenos").scrollIntoView({ behavior: "smooth" });
+    });
+
+    const btnModo = document.getElementById("btnModo");
+    btnModo.addEventListener("click", () => {
+      document.documentElement.classList.toggle("light");
+      const esClaro = document.documentElement.classList.contains("light");
+      btnModo.textContent = esClaro ? "🌙 Modo Noche" : "☀️ Modo Día";
+    });
+
+    const btnCopiar = document.getElementById("btnCopiarNum");
+    btnCopiar.addEventListener("click", async () => {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(WA_VISIBLE);
+          btnCopiar.textContent = "Copiado: +502 5017-9290";
+          setTimeout(() => { btnCopiar.textContent = "Copiar +502 5017-9290"; }, 2500);
+          return;
+        }
+      } catch (e) {}
+      btnCopiar.textContent = WA_VISIBLE;
+    });
+
+    document.getElementById("filtroMunicipio").addEventListener("change", pintarTerrenos);
+    document.getElementById("filtroZona").addEventListener("change", pintarTerrenos);
+    document.getElementById("btnLimpiar").addEventListener("click", () => {
+      document.getElementById("filtroMunicipio").value = "";
+      document.getElementById("filtroZona").value = "";
+      pintarTerrenos();
+    });
+
+    llenarOpciones();
+    cargarDatos();
+    pintarTerrenos();
+  </script>
+</body>
+</html>
